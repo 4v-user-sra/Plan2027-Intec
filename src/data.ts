@@ -449,7 +449,7 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
     index: "03",
     month: "Março",
     quarterLabel: "Q1 · 2027",
-    focusTitle: "Dia Mundial da Água",
+    focusTitle: "Água & Estudo de Expansão",
     campaigns: [
       {
         title: "Dia Mundial da Água",
@@ -461,6 +461,17 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
           { label: "Verba", value: "R$ 300" },
           { label: "Meta esperada", value: "80 vendas", highlight: true }
         ]
+      },
+      {
+        title: "Estudo & Plano de Mídia (Expansão)",
+        period: "março",
+        fields: [
+          { label: "Oferta", value: "Mapeamento de nova região/loja para expansão." },
+          { label: "Canal", value: "Estudo de mercado & geolocalização." },
+          { label: "Criativo", value: "Planejamento de comunicação regional." },
+          { label: "Verba", value: "Não se aplica" },
+          { label: "Meta esperada", value: "Plano de mídia concluído", highlight: true }
+        ]
       }
     ]
   },
@@ -468,7 +479,7 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
     index: "04",
     month: "Abril",
     quarterLabel: "Q2 · 2027",
-    focusTitle: "Dia do Trabalhador / Profissional",
+    focusTitle: "Trabalhador & Veiculação Nova Região",
     campaigns: [
       {
         title: "Dia do Trabalhador / Profissional",
@@ -480,6 +491,17 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
           { label: "Verba", value: "R$ 400" },
           { label: "Meta esperada", value: "100 vendas", highlight: true }
         ]
+      },
+      {
+        title: "Veiculação & Funnel Tracking (Expansão)",
+        period: "abr–jun",
+        fields: [
+          { label: "Oferta", value: "Campanha piloto na nova praça mapeada." },
+          { label: "Canal", value: "Meta + Google local (foco unidade)." },
+          { label: "Criativo", value: "Comunicação e criativos locais." },
+          { label: "Verba", value: "Verba piloto" },
+          { label: "Meta esperada", value: "Trackeamento e CPL validados", highlight: true }
+        ]
       }
     ]
   },
@@ -487,7 +509,7 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
     index: "05",
     month: "Maio",
     quarterLabel: "Q2 · 2027",
-    focusTitle: "Presentes Práticos de Dia das Mães",
+    focusTitle: "Dia das Mães & Acompanhamento Expansão",
     campaigns: [
       {
         title: "Dia das Mães Intec",
@@ -499,6 +521,17 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
           { label: "Verba", value: "R$ 300" },
           { label: "Meta esperada", value: "50 vendas", highlight: true }
         ]
+      },
+      {
+        title: "Otimização & Acompanhamento (Expansão)",
+        period: "maio",
+        fields: [
+          { label: "Oferta", value: "Ajuste de criativos e escala local." },
+          { label: "Canal", value: "Meta/Google Ads." },
+          { label: "Criativo", value: "Refinamento de oferta regional." },
+          { label: "Verba", value: "Escala piloto" },
+          { label: "Meta esperada", value: "Estabilização de leads", highlight: true }
+        ]
       }
     ]
   },
@@ -506,7 +539,7 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
     index: "06",
     month: "Junho",
     quarterLabel: "Q2 · 2027",
-    focusTitle: "Pico de Inverno — Chuveiros & Resistências",
+    focusTitle: "Inverno & Consolidação Expansão",
     campaigns: [
       {
         title: "Inverno sem banho frio",
@@ -517,6 +550,17 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
           { label: "Criativo", value: "Chuveiro trocado em 5 min." },
           { label: "Verba", value: "R$ 800/mês" },
           { label: "Meta esperada", value: "Pico de chuveiros do ano", highlight: true }
+        ]
+      },
+      {
+        title: "Fechamento & Análise de Unidade (Expansão)",
+        period: "junho",
+        fields: [
+          { label: "Oferta", value: "Avaliação de resultados da nova praça." },
+          { label: "Canal", value: "Funil integrado CRM." },
+          { label: "Criativo", value: "Relatório de performance regional." },
+          { label: "Verba", value: "Análise" },
+          { label: "Meta esperada", value: "Consolidação do modelo", highlight: true }
         ]
       }
     ]
@@ -553,39 +597,45 @@ export interface DeliveryRowItem {
 }
 
 export const deliveriesTableData = {
-  eyebrow: "07 · Rotina de Execução — O Quê, Quem & Quando",
-  title: "Cadência de Execução das Premissas",
-  subtitle: "Rotina contínua conectada às responsabilidades e marcos de Jan–Jun/2027.",
+  eyebrow: "08 · Rotina de Execução — O Quê, Quem & Quando",
+  title: "Cadência de Execução Mês a Mês (Jan–Jun/2027)",
+  subtitle: "Entregas, responsáveis e marcos conectados ao plano de campanhas e expansão.",
   rows: [
     {
-      when: "Diariamente",
+      when: "Janeiro / 2027",
       what:
-        "Acompanhamento de CRM (Kommo), resposta rápida ao lead, follow-up, tag de origem no caixa e coleta de CPF/telefone no checkout.",
-      who: "Gerentes (Luzia) + balcão · Duda (CRM)"
+        "Campanha 'Kit Calor Intec' (ventiladores, extensões e climatização) · Implantação de tag de origem no caixa (CRM) e regras do Parceiro Intec no ERP Bessan.",
+      who: "Squad V4 + Gerentes (Luzia) + Duda"
     },
     {
-      when: "Semanalmente",
+      when: "Fevereiro / 2027",
       what:
-        "Varredura conjunta (Meta/Google), checagem de estoque dos kits ABC e entrega/aprovação dos encartes semanais no prazo.",
-      who: "Squad V4 + Katiane"
+        "Lançamento da campanha 'Parceiro Intec' (cashback/crédito para eletricistas e instaladores) · Ativação de réguas de recompra na base de 2.800+ clientes.",
+      who: "Squad V4 + Katiane + Tiago"
     },
     {
-      when: "Quinzenalmente",
+      when: "Março / 2027",
       what:
-        "Check-in tático de criativos reais, gravações \"Resolve em 1 vídeo\", adesão ao Parceiro Intec e ajustes de campanha.",
+        "Campanha 'Dia Mundial da Água' (reparos e caixas d'água) · Estudo de mercado e desenvolvimento de plano de mídia para expansão em nova região · Fechamento do Q1.",
       who: "Squad V4 + Tiago e Katiane"
     },
     {
-      when: "Mensalmente",
+      when: "Abril / 2027",
       what:
-        "Fechamento do mês (faturamento por loja, vendas de anúncio, CPL < R$ 15 em Arujá), matriz RFV e verba do mês seguinte.",
-      who: "Tiago, Katiane, gerentes + Squad V4"
+        "Campanha 'Dia do Trabalhador / Profissional' (ferramentas e condições) · Início da veiculação piloto e trackeamento do funil da unidade em expansão.",
+      who: "Squad V4 + Equipe Intec"
     },
     {
-      when: "Marcos Jan–Jun/2027",
+      when: "Maio / 2027",
       what:
-        "08/01: Parceiro no ERP · 10/01: tag CRM · 15/01: 5 roteiros + Volta à Rotina · Fev: Parceiro Intec · 31/03: RFV + Q1 · 30/06: semestre.",
-      who: "Tiago, Katiane, Mateus, Luzia + V4"
+        "Campanha 'Dia das Mães Intec' (presentes práticos e iluminação) · Otimização de criativos regionais e acompanhamento de leads na praça de expansão.",
+      who: "Squad V4 + Katiane"
+    },
+    {
+      when: "Junho / 2027",
+      what:
+        "Campanha 'Inverno sem banho frio' (resistências e chuveiros) · Fechamento do semestre, análise consolidada de performance e resultados da praça de expansão.",
+      who: "Squad V4 + Tiago, Katiane e gerentes"
     }
   ] as DeliveryRowItem[]
 };
