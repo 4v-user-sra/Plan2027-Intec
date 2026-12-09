@@ -30,19 +30,10 @@ export function Hero() {
       <motion.div
         style={{ y: shapeReverseY }}
         aria-hidden="true"
-        className="absolute bottom-[-120px] -left-24 w-[320px] h-[320px] md:w-[460px] md:h-[460px] bg-v4-red/10 rounded-tr-[160px] border-t border-r border-v4-red/20 pointer-events-none"
+        className="absolute bottom-[-120px] -left-24 w-[320px] h-[320px] md:w-[460px] md:h-[460px] bg-brand-gold/10 rounded-tr-[160px] border-t border-r border-brand-gold/20 pointer-events-none"
       />
 
       <div className="max-w-5xl mx-auto w-full relative z-10">
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.45, ease: 'easeOut' }}
-          className="text-xs md:text-sm font-bold uppercase tracking-[0.22em] text-brand-gold mb-6"
-        >
-          {openingData.kicker}
-        </motion.p>
-
         <motion.h1
           initial={{ opacity: 0, y: 26 }}
           animate={{ opacity: 1, y: 0 }}
@@ -52,18 +43,9 @@ export function Hero() {
           {openingData.titlePrefix}{' '}
           <span className="text-brand-gold">{openingData.titleHighlight}</span>
           <span className="block text-2xl sm:text-4xl md:text-[40px] font-normal text-brand-gold-light mt-4">
-            {openingData.client} · {openingData.periodLabel}
+            {openingData.client}
           </span>
         </motion.h1>
-
-        <motion.p
-          initial={{ opacity: 0, y: 22 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.16, ease: 'easeOut' }}
-          className="mt-8 text-lg sm:text-xl md:text-2xl font-normal text-brand-ivory/80 max-w-3xl leading-relaxed"
-        >
-          {openingData.subtitle}
-        </motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 18 }}

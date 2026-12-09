@@ -2,7 +2,7 @@ import { projectTimeline2026Data } from '../data';
 import { FadeIn } from './FadeIn';
 
 export function VolumeSection() {
-  const { phases, projectSheet } = projectTimeline2026Data;
+  const { phases } = projectTimeline2026Data;
 
   return (
     <section
@@ -22,7 +22,7 @@ export function VolumeSection() {
           </p>
         </FadeIn>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {phases.map((item, idx) => (
             <FadeIn
               key={item.label}
@@ -33,7 +33,7 @@ export function VolumeSection() {
                 <div className="text-[11px] font-bold uppercase tracking-wider text-brand-gold/85 mb-2">
                   {item.label}
                 </div>
-                <div className="text-xl font-heading font-bold tabular-nums mb-3 text-brand-gold-light">
+                <div className="text-2xl font-heading font-bold tabular-nums mb-4 text-brand-gold-light">
                   {item.value}
                 </div>
               </div>
@@ -43,26 +43,6 @@ export function VolumeSection() {
             </FadeIn>
           ))}
         </div>
-
-        <FadeIn delay={0.22}>
-          <div className="bg-brand-surface/92 border border-brand-gold/25 rounded-[14px] p-6 md:p-7">
-            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-gold mb-4">
-              {projectSheet.eyebrow}
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-              {projectSheet.items.map((item) => (
-                <div key={item.label} className="pt-3 md:pt-0 border-t md:border-t-0 md:border-l border-brand-gold/15 md:pl-5 first:border-t-0 first:border-l-0 first:pl-0">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-brand-gold/80 mb-1">
-                    {item.label}
-                  </div>
-                  <p className="text-xs text-brand-ivory/85 leading-relaxed">
-                    {item.value}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </FadeIn>
       </div>
     </section>
   );

@@ -28,17 +28,17 @@ export function Closing() {
       />
       <div
         aria-hidden="true"
-        className="absolute -top-24 -left-24 w-[280px] h-[280px] bg-v4-red/10 rounded-br-[140px] border-b border-r border-v4-red/20 pointer-events-none"
+        className="absolute -top-24 -left-24 w-[280px] h-[280px] bg-brand-gold/10 rounded-br-[140px] border-b border-r border-brand-gold/20 pointer-events-none"
       />
 
       <div className="max-w-4xl mx-auto text-center relative z-10">
         <FadeIn>
-          <h2 className="text-3xl sm:text-5xl md:text-6xl font-heading font-bold text-brand-gold-light mb-6 leading-tight text-balance">
+          <h2 className="text-5xl sm:text-6xl md:text-7xl lg:text-[84px] font-heading font-bold text-brand-gold-light mb-6 leading-[1.03] text-balance">
             {closingData.headline}
           </h2>
 
-          <p className="text-base sm:text-lg md:text-xl text-brand-ivory/80 leading-relaxed max-w-2xl mx-auto mb-12">
-            {closingData.subtext}
+          <p className="text-2xl sm:text-3xl md:text-4xl font-heading font-semibold text-brand-ivory mb-12 leading-snug text-balance">
+            {closingData.subheadline}
           </p>
 
           <button
@@ -49,10 +49,6 @@ export function Closing() {
             Voltar ao Início
           </button>
         </FadeIn>
-      </div>
-
-      <div className="max-w-6xl mx-auto mt-20 pt-8 border-t border-brand-gold/15 text-center text-xs text-brand-ivory/55 font-medium relative z-10">
-        Intec Elétrica &amp; Hidráulica · Retrospectiva 2026 &amp; Planejamento 2027 (jan–jun) · V4 Company
       </div>
     </footer>
   );

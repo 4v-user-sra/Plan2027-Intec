@@ -1,6 +1,6 @@
 import { learningsSectionData } from '../data';
 import { FadeIn } from './FadeIn';
-import { AlertCircle } from 'lucide-react';
+import { CheckCircle2 } from 'lucide-react';
 
 export function LearningsSection() {
   return (
@@ -26,28 +26,27 @@ export function LearningsSection() {
             <FadeIn
               key={item.title}
               delay={0.05 + idx * 0.06}
-              className="bg-brand-black/92 border border-v4-red/30 rounded-[14px] p-7 flex flex-col justify-between"
+              className="bg-brand-black/92 border border-brand-gold/30 rounded-[14px] p-7 flex flex-col justify-between"
             >
               <div>
-                <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-v4-red mb-3">
-                  <AlertCircle className="w-3.5 h-3.5" />
+                <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-brand-gold mb-3">
+                  <CheckCircle2 className="w-3.5 h-3.5" />
                   <span>{item.tag}</span>
                 </div>
-                <h3 className="text-xl font-heading font-bold text-brand-ivory mb-3">
+                <h3 className="text-xl font-heading font-bold text-brand-ivory mb-4">
                   {item.title}
                 </h3>
-                <p className="text-sm text-brand-ivory/75 leading-relaxed mb-5">
-                  {item.whatHappened}
-                </p>
-              </div>
 
-              <div className="pt-4 border-t border-brand-gold/15">
-                <div className="text-[11px] font-bold uppercase tracking-wider text-brand-gold mb-1">
-                  Premissa / Regra Para 2027
+                <div className="space-y-2.5 text-sm">
+                  <div className="flex gap-2.5">
+                    <span className="text-brand-gold font-bold shrink-0">Funcionou:</span>
+                    <span className="text-brand-ivory/90">{item.worked}</span>
+                  </div>
+                  <div className="flex gap-2.5">
+                    <span className="text-brand-ivory/55 font-semibold shrink-0">Evitar:</span>
+                    <span className="text-brand-ivory/70">{item.avoid}</span>
+                  </div>
                 </div>
-                <p className="text-sm text-brand-gold-light font-medium leading-relaxed">
-                  {item.newRule}
-                </p>
               </div>
             </FadeIn>
           ))}

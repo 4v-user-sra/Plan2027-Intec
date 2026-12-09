@@ -47,10 +47,10 @@ export function PremisesRisksSection() {
 
           <FadeIn
             delay={0.12}
-            className="bg-brand-black/92 border border-v4-red/35 rounded-[14px] p-7 md:p-8"
+            className="bg-brand-black/92 border border-brand-gold/30 rounded-[14px] p-7 md:p-8"
           >
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-v4-red mb-3">
-              <ShieldAlert className="w-4 h-4 text-v4-red" />
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold mb-3">
+              <ShieldAlert className="w-4 h-4 text-brand-gold" />
               <span>Compromissos &amp; Mitigação</span>
             </div>
             <h3 className="text-2xl font-heading font-bold text-brand-ivory mb-5">
@@ -59,7 +59,7 @@ export function PremisesRisksSection() {
             <ul className="space-y-3.5 text-sm md:text-[15px] text-brand-ivory/85 leading-relaxed">
               {agencySide.points.map((point) => (
                 <li key={point} className="flex gap-2.5">
-                  <span className="text-v4-red font-bold">·</span>
+                  <span className="text-brand-gold font-bold">·</span>
                   <span>{point}</span>
                 </li>
               ))}

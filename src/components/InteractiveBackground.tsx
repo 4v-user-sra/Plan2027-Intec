@@ -93,7 +93,7 @@ export function InteractiveBackground() {
       const glowRadius = mouse.active ? 340 : 260;
       const radial = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, glowRadius);
       radial.addColorStop(0, mouse.active ? 'rgba(229, 178, 59, 0.14)' : 'rgba(229, 178, 59, 0.07)');
-      radial.addColorStop(0.45, 'rgba(217, 30, 42, 0.045)');
+      radial.addColorStop(0.45, 'rgba(229, 178, 59, 0.045)');
       radial.addColorStop(1, 'rgba(6, 6, 8, 0)');
       ctx.fillStyle = radial;
       ctx.fillRect(0, 0, width, height);
@@ -133,7 +133,7 @@ export function InteractiveBackground() {
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(mouse.x, mouse.y);
           ctx.strokeStyle = p.isAccent
-            ? `rgba(217, 30, 42, ${lineAlpha})`
+            ? `rgba(229, 178, 59, ${lineAlpha})`
             : `rgba(252, 226, 124, ${lineAlpha})`;
           ctx.lineWidth = 0.9;
           ctx.stroke();
@@ -158,8 +158,8 @@ export function InteractiveBackground() {
         const haloSize = p.size * (4 + nearMouse * 2.5);
         const nodeGlow = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, haloSize);
         if (p.isAccent) {
-          nodeGlow.addColorStop(0, `rgba(217, 30, 42, ${alpha * 0.95})`);
-          nodeGlow.addColorStop(1, 'rgba(217, 30, 42, 0)');
+          nodeGlow.addColorStop(0, `rgba(229, 178, 59, ${alpha * 0.95})`);
+          nodeGlow.addColorStop(1, 'rgba(229, 178, 59, 0)');
         } else {
           nodeGlow.addColorStop(0, `rgba(252, 226, 124, ${alpha})`);
           nodeGlow.addColorStop(1, 'rgba(229, 178, 59, 0)');
@@ -170,7 +170,7 @@ export function InteractiveBackground() {
         ctx.fill();
 
         ctx.fillStyle = p.isAccent
-          ? `rgba(217, 30, 42, ${Math.min(0.8, alpha * 1.4)})`
+          ? `rgba(229, 178, 59, ${Math.min(0.8, alpha * 1.4)})`
           : `rgba(252, 226, 124, ${Math.min(0.85, alpha * 1.5)})`;
 
         ctx.beginPath();
