@@ -27,7 +27,7 @@ export function Results() {
 
         {/* Top Row: Featured Arujá Revenue vs 100k Goal + Meta vs Google Visual Chart */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
-          <FadeIn delay={0.05} className="lg:col-span-5 bg-brand-black/92 border border-brand-gold/35 rounded-[16px] p-7 md:p-8 flex flex-col justify-between">
+          <FadeIn delay={0.05} className="lg:col-span-5 bg-brand-black/92 border border-brand-gold/35 rounded-[16px] p-7 md:p-8 flex flex-col justify-center h-full">
             <div>
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold mb-3">
                 <TrendingUp className="w-4 h-4 text-brand-gold" />
@@ -43,28 +43,8 @@ export function Results() {
                 />
               </div>
 
-              <p className="text-sm text-brand-ivory/80 font-medium mb-6">
+              <p className="text-sm text-brand-ivory/80 font-medium">
                 {featuredRevenue.unitNote}
-              </p>
-            </div>
-
-            <div className="pt-5 border-t border-brand-gold/15">
-              <div className="flex justify-between items-baseline text-xs font-semibold mb-2 tabular-nums">
-                <span className="text-brand-ivory/75">Representatividade da meta (R$ 100 mil/mês)</span>
-                <span className="text-brand-gold-light">{featuredRevenue.goalPercent}%</span>
-              </div>
-              <div className="h-3 w-full rounded-[6px] bg-brand-surface overflow-hidden">
-                <motion.div
-                  initial={{ scaleX: 0 }}
-                  whileInView={{ scaleX: 1 }}
-                  viewport={{ once: true, margin: '-40px' }}
-                  transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-                  style={{ width: `${featuredRevenue.goalPercent}%`, transformOrigin: 'left' }}
-                  className="h-full bg-gradient-to-r from-brand-gold to-brand-gold-light rounded-[6px]"
-                />
-              </div>
-              <p className="text-xs text-brand-gold/85 mt-2 tabular-nums">
-                {featuredRevenue.goalLabel}
               </p>
             </div>
           </FadeIn>

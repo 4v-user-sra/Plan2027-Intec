@@ -24,14 +24,12 @@ export const performance2026Data = {
   title: "Faturamento & Mídia 2026",
   subtitle: "Consolidado de 18/09 a 04/12/2026 · Meta Ads, Google Ads e faturamento.",
   featuredRevenue: {
-    eyebrow: "Arujá (desde 30/09) · Grupo ~R$ 9 mi/ano",
-    numericValue: 45,
+    eyebrow: "Apontamento no CRM · Grupo ~R$ 9 mi/ano",
+    numericValue: 47,
     decimals: 0,
     prefix: "R$ ",
     suffix: " mil",
-    unitNote: "Apontado no funil de Arujá desde a 1ª campanha (30/09).",
-    goalPercent: 45,
-    goalLabel: "45% da meta mensal de R$ 100 mil/mês"
+    unitNote: "Apontado no CRM desde a campanha ativada em 30/09 até o momento."
   },
   channelComparison: {
     title: "Meta Ads × Google Ads (18/09–04/12)",
