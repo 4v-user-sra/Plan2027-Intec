@@ -602,7 +602,7 @@ export const deliveriesTableData = {
     {
       when: "Janeiro / 2027",
       what:
-        "Campanha 'Kit Calor Intec' (ventiladores, extensões e climatização) · Implantação de tag de origem no caixa (CRM) e regras do Parceiro Intec no ERP Bessan.",
+        "Campanha 'Kit Calor Intec' (ventiladores, extensões e climatização) · Implantação de tag de origem no caixa (CRM) e regras do Parceiro Intec no ERP.",
       who: "Squad V4 + Gerentes (Luzia) + Duda"
     },
     {
