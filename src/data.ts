@@ -29,7 +29,7 @@ export const performance2026Data = {
     decimals: 0,
     prefix: "R$ ",
     suffix: " mil",
-    unitNote: "Apontado no CRM desde a campanha ativada em 30/09 até o momento."
+    unitNote: "Apontado no CRM desde a primeira campanha ativada até o momento"
   },
   channelComparison: {
     title: "Meta Ads × Google Ads (18/09–04/12)",
